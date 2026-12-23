@@ -22,11 +22,9 @@ Then upload a file, for example `project_final/StackOverflow_Developer_Survey_20
 
 ## Project structure
 ```
-project_final/
-├── project/
-│   ├── app.py
-│   └── sections/
-└── StackOverflow_Developer_Survey_2026_Dataset.xlsx
+project/
+  ├── app.py
+  └── sections/
 ```
 
 ## Team
