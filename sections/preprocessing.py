@@ -23,6 +23,7 @@ def render_preprocessing(data):
     label_enc = st.multiselect("Select ordinal categorical columns:", options=label_options, key="label_enc_cols")
     if label_enc:
         for col in label_enc:
+            data[col]=data[col].astype(object)
             mask = data[col].notna()
             data.loc[mask, col] = label_encoder.fit_transform(data.loc[mask, col].astype(str))
         st.write(data.head())
